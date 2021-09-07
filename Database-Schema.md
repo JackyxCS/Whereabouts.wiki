@@ -1,0 +1,1 @@
+![database](https://github.com/JackyxCS/Instagram-Clone/blob/5cd794c5f7cf4b921f829f8ec11d43cd90f461bd/db_schema.pdf)
