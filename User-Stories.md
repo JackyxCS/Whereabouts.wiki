@@ -24,3 +24,25 @@
     - When I'm on either the /signup or /login pages:
         - I can click on a Demo User button to log me in and allow me access as a normal user.
             - So that I can test the site's features and functionality without needing to stop and enter credentials.
+
+# Locations
+- As a logged-in user, I would like to be able to generate random locations, select my radius, select a location to visit, and view the Google Map for my selected location.
+
+# Posts
+- As a logged-in user, I would like to be able to view others' posts, make my own posts, update my posts, and delete my posts.
+- As a unauthenticated user, I would like to be able to view the top post and be prompted to login.
+
+# Likes
+- As a logged-in user, I would like to be able to see likes on posts, like posts, and unlike posts.
+
+# Commenting
+- As a logged-in user, I would like to be able to see comments, make comments, update my comments, and delete my comments.
+
+# Photo feed
+- As a logged-in user, I can see top posts and interact with them.
+- As an unauthenticated user, I can see top posts but cannot interact with them.
+
+# Categorization (Bonus)
+- As a logged-in user, I can vote for a category I think a post belongs to.
+- As a logged-in user, I can see how I categorized other posts.
+
