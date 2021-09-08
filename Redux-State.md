@@ -21,14 +21,8 @@
     1: {
       id: 1,
       user_id: 1,
-      image_1: "image/src",
-      image_2: "image/src",
-      image_3: "image/src",
-      image_4: "image/src",
-      image_5: "image/src",
-      # image_urls: [1, 2, 3, 4, 5],
+      image_urls: [1, 2, 3, 4, 5],
       description: "Really Creepy Place",
-      # like_count: 376,
       liker_ids: [1, 2, 3],
     }
   },
