@@ -5,3 +5,5 @@ Welcome to the Instagram-Clone wiki!
 [User Stories](./user-stories)
 
 [Database Schema](./database-schema)
+
+[Redux State](./redux-state)
