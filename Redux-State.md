@@ -38,10 +38,5 @@
       name: 'Demo'
     }
   },
-  errors: [
-    "Unauthorized",
-    "Incorrect username/password combination",
-    "Title cannot exceed 20 characters in length"
-  ]
 }
 ```
