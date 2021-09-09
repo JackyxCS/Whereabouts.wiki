@@ -9,3 +9,5 @@ Welcome to the Instagram-Clone wiki!
 [Redux State](./redux-state)
 
 [Frontend Routes](./frontend-routes)
+
+[API Routes](./api-routes)
