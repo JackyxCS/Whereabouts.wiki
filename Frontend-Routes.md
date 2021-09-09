@@ -3,6 +3,14 @@
 ## /
 * GET / -> home page with details about our site and how to use it
 
+## /users/signup
+* GET /users/signup
+* POST /users/signup
+
+# /users/login
+* GET /users/login
+* POST /users/login
+
 ## /explore
 * GET /explore -> explore page with details about other users' pictures
 
