@@ -37,7 +37,7 @@
 ## /likes/:likeID
 * GET post/:postID/likes/new
 * POST post/:postID/likes/new
-* DELETE /likes/:likeID
+* DELETE likes/:likeID
 
 
 
