@@ -8,6 +8,7 @@
       username: "Demo",
       email: "demo@aa.io",
       profile_picture: "url",
+      current_location: ["lat", "lng", "rad"],
     },
   },
   locations: {
