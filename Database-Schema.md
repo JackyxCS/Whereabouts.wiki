@@ -1,1 +1,1 @@
-![](https://github.com/JackyxCS/Instagram-Clone/blob/main/db_schema.png)
+![](https://github.com/JackyxCS/Whereabouts/blob/main/db_schema.png)
