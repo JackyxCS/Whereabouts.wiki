@@ -18,6 +18,7 @@
 1. access user's coords to explore (current mission, can only see your's)
 2. access user's posts
 * GET /users/username -> profile page
+* PUT /users/username -> edit profile form (change photo, lat, lng, radius)
 
 ## /posts/:postID
 1. shows user's post images, post text, map location of post, post likes, post comments
