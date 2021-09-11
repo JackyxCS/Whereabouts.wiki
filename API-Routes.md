@@ -5,6 +5,7 @@
 - POST /users/signup
 - GET /users/login
 - POST /users/login
+- PUT /users/username
 
 ## explore
 - GET /explore
