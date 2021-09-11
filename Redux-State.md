@@ -8,14 +8,14 @@
       username: "Demo",
       email: "demo@aa.io",
       profile_picture: "url",
-      current_location: ["lat", "lng", "rad"],
+      user_location: ["lat", "lng", "rad"],
     },
   },
-  locations: {
+  missions: {
     1: {
       id: 1,
-      lat: 40.000421,
-      lng: 28.41234,
+      user_id: 1
+      mission_location: ["lat", "lng"],
     }
   },
   posts: {
@@ -23,6 +23,7 @@
       id: 1,
       user_id: 1,
       image_urls: [1, 2, 3, 4, 5],
+      post_location: ["lat", "lng"],
       description: "Really Creepy Place",
       liker_ids: [1, 2, 3],
     }
