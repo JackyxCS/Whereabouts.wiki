@@ -1,6 +1,6 @@
 # API-Routes
 
-### ALL ROUTES APPENDED WITH "/api"
+### ALL ROUTES PREPENDED WITH "/api"
 ----
 ## users
 - GET /users
