@@ -69,11 +69,9 @@
 * PUT /comments/:commentID -> edit a specific users comment
 * DELETE /comments/:commentID  -> delete a specific users comment
 
-## likes 
-likes were housed in post_user_like_ids array that was returned from post routes to.dict() method
-
-GET /posts/:postId -> get post likes on post_user_like_ids key
-PUT /post/:postId -> add or delete likes on post_user_like_ids key 
+GET /posts/:postId/likes -> get post likes 
+POST /post/:postId/likes/:likeId -> add user like on post
+DELETE /post/:postId/likes/:likeId -> delete user like on post
 
 
 
