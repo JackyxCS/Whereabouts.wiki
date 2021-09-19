@@ -35,7 +35,8 @@
 * GET /posts/-> redux filters session users posts
 * GET /posts/new -> get new post form
 * POST /posts/new -> REACT MODAL post new mission 
-* PUT /users/userId -> edit user info (change photo, lat, lng, radius)
+* PUT /users/userId -> edit user info (lat, lng, radius)
+* PUT /users/userId/photo -> edit user profile picture
 * GET /missions/ -> gets 3 random missions
 * POST /missions/choose/ -> used for accepting ONE mission
 * POST /missions/ -> post of accepted mission to database
