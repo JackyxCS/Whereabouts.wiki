@@ -1,16 +1,15 @@
 # Frontend Routes
 ----
-## /
-* GET / -> home page with details about our site and how to use it
+## / (HOME PAGE) -> home page with details about our site and how to use it
 
-## /signup -> React Modal that signs new user up
+## /signup -> REACT MODAL that signs new user up
 
 ### calls to API
 * GET /users/signup
 * POST /users/signup
 
 
-## /users/login -> React Modal that logs existing users in
+## /users/login -> REACT MODAL that logs existing users in
 
 ### calls to API
 * GET /users/login
@@ -22,7 +21,7 @@
 * GET POSTS /posts
 
 
-## /users/userid
+## /users/userid (PROFILE PAGE)
 
 1. access user's coords to explore (current mission, can only see your's)
 2. access user's posts
@@ -35,15 +34,12 @@
 * GET /users/ -> profile page
 * GET /posts/-> redux filters session users posts
 * GET /posts/new -> get new post form
-* POST /posts/new -> post new mission 
+* POST /posts/new -> REACT MODAL post new mission 
 * PUT /users/userId -> edit user info (change photo, lat, lng, radius)
 * GET /missions/ -> gets 3 random missions
 * POST /missions/choose/ -> used for accepting ONE mission
 * POST /missions/ -> post of accepted mission to database
 * DELETE /missions/ -> deletes mission 
-
-
-
 
 
 ## /posts/:postID
@@ -63,21 +59,21 @@
 
 ### calls to API
 * GET /posts/postID -> single post page
-* PUT /posts/postID -> update your post form (you cannot change the photos, only text)
-* DELETE /posts/postID -> deletes you posts
+* PUT /posts/postID -> REACT MODAL update post description form
+* DELETE /posts/postID -> deletes user post
 
+* GET /comments/ -> gets all comments, specific post comments filtered
+* GET post/:postID/comments/new -> REACT MODAL get comment submission form 
+* POST post/:postID/comments/new -> post new comment
+* PUT /comments/:commentID -> edit a specific users comment
+* DELETE /comments/:commentID  -> delete a specific users comment
 
-## /comments/:commentID
-* GET /comments/:commentID
-* GET post/:postID/comments/new
-* POST post/:postID/comments/new
-* PUT /comments/:commentID
-* DELETE /comments/:commentID
+## likes 
+likes were housed in post_user_like_ids array that was returned from post routes to.dict() method
 
-## /likes/:likeID
-* GET post/:postID/likes/new
-* POST post/:postID/likes/new
-* DELETE likes/:likeID
+GET /posts/:postId -> get post likes on post_user_like_ids key
+PUT /post/:postId -> add or delete likes on post_user_like_ids key 
+
 
 
 
