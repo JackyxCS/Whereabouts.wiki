@@ -11,3 +11,5 @@ Welcome to the Instagram-Clone wiki!
 [Frontend Routes](./frontend-routes)
 
 [API Routes](./api-routes)
+
+[Wireframes](./wireframes)
